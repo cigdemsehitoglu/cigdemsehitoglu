@@ -1,4 +1,4 @@
-# Hi, I'm Ayşe Çiğdem Şehitoğlu 👋
+# Hi, I'm Çiğdem Şehitoğlu 👋
 
 **Data Engineer | Analytics Engineering | Cloud Data Platforms**
 
