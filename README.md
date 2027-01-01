@@ -156,14 +156,15 @@ A collaborative data quality project built around Polars, focusing on profiling,
 
 ---
 
+
 ## 📊 GitHub Activity
 
-<p align="left">
+<p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=cigdemsehitoglu&show_icons=true&rank_icon=github" alt="GitHub Stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cigdemsehitoglu&layout=compact" alt="Top Languages">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cigdemsehitoglu&layout=donut&langs_count=8" alt="Most Used Languages">
 </p>
 
-<p align="left">
+<p align="center">
   <img src="https://streak-stats.demolab.com?user=cigdemsehitoglu" alt="GitHub Contribution Streak">
 </p>
 
