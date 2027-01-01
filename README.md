@@ -47,6 +47,7 @@ I'm especially interested in projects that transform complex public datasets int
 
 ---
 
+
 ## 🏥 Featured Projects
 
 ### [PharmacyOS](https://github.com/cigdemsehitoglu/PharmacyOS)
@@ -57,6 +58,26 @@ The project includes PostgreSQL, dbt analytics engineering, Apache Airflow orche
 
 **Scope note:** Operational pharmacy records in this repository are synthetic demonstration data. PharmacyOS is a portfolio platform, not a production dispensing system or clinical decision-support product. Its data quality assessment is documented as PASS_WITH_LIMITATIONS.
 
+### [FDA Drug Shortage Intelligence](https://github.com/cigdemsehitoglu/FDA-Drug-Shortage-Intelligence)
+
+An exploratory analysis of FDA openFDA drug shortage records using Python, Pandas, SQLite, and SQL.
+
+Covers data preparation, relational storage, shortage status, dosage forms, manufacturers, reported reasons, and trend analysis.
+
+### [FDA Pharmaceutical Approval Intelligence](https://github.com/cigdemsehitoglu/FDA-Pharmaceutical-Approval-Intelligence)
+
+A regulatory analytics project integrating FDA Drugs@FDA and Orange Book product-level records.
+
+Includes a reproducible Python ETL workflow, identifier standardization, validated joins, SQL analysis, and an interactive dashboard.
+
+- [Live Streamlit Dashboard](https://fda-pharmaceutical-intelligence.streamlit.app/)
+
+### [DataFlow Core](https://github.com/cigdemsehitoglu/dataflow-core)
+
+A modular, connector-based Python data engineering foundation for ingestion, profiling, validation, standardization, transformation, and publishing across heterogeneous sources.
+
+**Project status: Alpha.** The current implementation focuses on local-file and SQLite workflows with data contracts, quarantine, provenance, reconciliation, and reproducible outputs. It is not presented as a production-ready enterprise platform.
+
 ### [NYC Urban Mobility & City Services Intelligence](https://github.com/cigdemsehitoglu/NYC-Urban-Mobility-and-City-Services-Intelligence)
 
 An end-to-end data engineering and analytics project combining NYC Yellow Taxi, 311 service requests, NOAA weather, and geographic reference data.
@@ -65,12 +86,6 @@ The project documents reproducible ETL, Spark and Parquet processing, DuckDB and
 
 - [Live Streamlit Application](https://nyc-urban-mobility-and-city-services-intelligence.streamlit.app/)
 - [Business Interview Studio](https://nyc-urban-mobility-and-city-services-intelligence.streamlit.app/business-interview-studio)
-
-### [DataFlow Core](https://github.com/cigdemsehitoglu/dataflow-core)
-
-A modular, connector-based Python data engineering foundation for ingestion, profiling, validation, standardization, transformation, and publishing across heterogeneous sources.
-
-**Project status: Alpha.** The current implementation focuses on local-file and SQLite workflows with data contracts, quarantine, provenance, reconciliation, and reproducible outputs. It is not presented as a production-ready enterprise platform.
 
 ---
 
@@ -161,8 +176,20 @@ A collaborative data quality project built around Polars, focusing on profiling,
 ## 🔗 Find Me
 
 <p align="left">
-  <a href="https://github.com/cigdemsehitoglu?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Repositories">
+  <a href="https://github.com/cigdemsehitoglu">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Profile">
+  </a>
+  <a href="mailto:cigdem.sehitoglu1@gmail.com">
+    <img src="https://img.shields.io/badge/Email-cigdem.sehitoglu1%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email">
+  </a>
+  <a href="https://github.com/cigdemsehitoglu/portfolio">
+    <img src="https://img.shields.io/badge/Portfolio-Repository-181717?style=flat-square&logo=github&logoColor=white" alt="Portfolio Repository">
+  </a>
+  <a href="https://cigdemsehitoglu.github.io/portfolio/">
+    <img src="https://img.shields.io/badge/Website-Portfolio-0A66C2?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio Website">
+  </a>
+  <a href="https://orcid.org/0009-0000-5680-3097">
+    <img src="https://img.shields.io/badge/ORCID-0009--0000--5680--3097-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID">
   </a>
   <a href="https://devtrack.live/u/cigdemsehitoglu">
     <img src="https://img.shields.io/badge/DevTrack-Activity-6E56CF?style=flat-square&logo=github&logoColor=white" alt="DevTrack">
