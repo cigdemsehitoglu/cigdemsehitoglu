@@ -69,7 +69,7 @@ Technical notes and practical lessons from my work in data engineering, analytic
 
 - 🌐 [Portfolio website](https://cigdemsehitoglu.github.io/portfolio/)
 - 💻 [GitHub repositories](https://github.com/cigdemsehitoglu?tab=repositories)
-
+- 📊 [DevTrack Profile & GitHub Activity](https://devtrack.live/u/cigdemsehitoglu)
 ---
 
 *Project descriptions and status labels are intentionally aligned with the documentation in each repository. Education, certifications, and direct contact details are omitted until exact public information is confirmed.*
