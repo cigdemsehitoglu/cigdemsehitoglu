@@ -13,27 +13,36 @@ A pharmaceutical data engineering and intelligence platform integrating public F
 
 **Scope note:** Operational pharmacy records in this repository are synthetic demonstration data. PharmacyOS is a portfolio platform, not a production dispensing system or clinical decision-support product. Its data quality assessment is documented as PASS_WITH_LIMITATIONS.
 
-### 📉 [FDA Drug Shortage Intelligence](https://github.com/cigdemsehitoglu/FDA-Drug-Shortage-Intelligence)
-An exploratory analysis of FDA openFDA drug shortage records using Python, Pandas, SQLite, and SQL. The project covers data preparation, relational storage, shortage status, dosage forms, manufacturers, reported reasons, and trend analysis.
+### 🚕 [NYC Urban Mobility & City Services Intelligence](https://github.com/cigdemsehitoglu/NYC-Urban-Mobility-and-City-Services-Intelligence)
+An end-to-end data engineering and analytics project combining NYC Yellow Taxi, 311 service requests, NOAA weather, and geographic reference data. The repository documents reproducible ETL, Spark and Parquet processing, DuckDB and dbt models, cloud warehouse work, data quality validation, and interactive analytics.
 
-### 💊 [FDA Pharmaceutical Approval Intelligence](https://github.com/cigdemsehitoglu/FDA-Pharmaceutical-Approval-Intelligence)
-A regulatory analytics project integrating FDA Drugs@FDA and Orange Book product-level records. It includes a reproducible Python ETL workflow, identifier standardization, validated joins, SQL analysis, and an interactive dashboard.
-
-- [Live Streamlit dashboard](https://fda-pharmaceutical-intelligence.streamlit.app/)
-
-### 🧩 [Polars Data Quality Profiler](https://github.com/cigdemsehitoglu/polars-data-quality-profiler)
-A collaborative data quality project built around Polars, with a focus on profiling, validation, reproducible testing, and maintainable data quality workflows.
+- [Live Streamlit application](https://nyc-urban-mobility-and-city-services-intelligence.streamlit.app/)
+- [Business Interview Studio](https://nyc-urban-mobility-and-city-services-intelligence.streamlit.app/business-interview-studio)
 
 ### ⚙️ [DataFlow Core](https://github.com/cigdemsehitoglu/dataflow-core)
 A modular, connector-based Python data engineering foundation for ingestion, profiling, validation, standardization, transformation, and publishing across heterogeneous sources.
 
 **Project status: Alpha.** The current implementation focuses on local-file and SQLite workflows with data contracts, quarantine, provenance, reconciliation, and reproducible outputs. It is not presented as a production-ready enterprise platform.
 
-### 🚕 [NYC Urban Mobility & City Services Intelligence](https://github.com/cigdemsehitoglu/NYC-Urban-Mobility-and-City-Services-Intelligence)
-An end-to-end data engineering and analytics project combining NYC Yellow Taxi, 311 service requests, NOAA weather, and geographic reference data. The repository documents reproducible ETL, Spark and Parquet processing, DuckDB and dbt models, cloud warehouse work, data quality validation, and interactive analytics.
+## Additional Projects
 
-- [Live Streamlit application](https://nyc-urban-mobility-and-city-services-intelligence.streamlit.app/)
-- [Business Interview Studio](https://nyc-urban-mobility-and-city-services-intelligence.streamlit.app/business-interview-studio)
+### 📉 [FDA Drug Shortage Intelligence](https://github.com/cigdemsehitoglu/FDA-Drug-Shortage-Intelligence)
+An exploratory analysis of FDA openFDA drug shortage records using Python, Pandas, SQLite, and SQL. Covers data preparation, relational storage, shortage status, dosage forms, manufacturers, reported reasons, and trend analysis.
+
+### 💊 [FDA Pharmaceutical Approval Intelligence](https://github.com/cigdemsehitoglu/FDA-Pharmaceutical-Approval-Intelligence)
+A regulatory analytics project integrating FDA Drugs@FDA and Orange Book product-level records. Includes a reproducible Python ETL workflow, identifier standardization, validated joins, SQL analysis, and an interactive dashboard.
+
+- [Live Streamlit dashboard](https://fda-pharmaceutical-intelligence.streamlit.app/)
+
+### 🧩 [Polars Data Quality Profiler](https://github.com/cigdemsehitoglu/polars-data-quality-profiler)
+A collaborative data quality project built around Polars, with a focus on profiling, validation, reproducible testing, and maintainable data quality workflows.
+
+## Engineering Notes
+
+Technical notes and practical lessons from my work in data engineering, analytics engineering, and data quality.
+
+- *Coming soon: Building a Reproducible Data Quality Baseline with Polars*
+- *More engineering notes will be added as projects evolve.*
 
 ## Technologies & Areas of Practice
 
