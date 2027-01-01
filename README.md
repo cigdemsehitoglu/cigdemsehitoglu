@@ -35,9 +35,6 @@ An end-to-end data engineering and analytics project combining NYC Yellow Taxi, 
 - [Live Streamlit application](https://nyc-urban-mobility-and-city-services-intelligence.streamlit.app/)
 - [Business Interview Studio](https://nyc-urban-mobility-and-city-services-intelligence.streamlit.app/business-interview-studio)
 
-### 🛠️ [MySQL DBA Validator](https://github.com/cigdemsehitoglu/mysql-dba-validator)
-A database validation project focused on MySQL database checks and supporting database administration workflows.
-
 ## Technologies & Areas of Practice
 
 | Area | Tools and technologies |
