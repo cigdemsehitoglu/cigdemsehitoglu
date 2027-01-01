@@ -168,7 +168,7 @@ A collaborative data quality project built around Polars, focusing on profiling,
 
 <p align="center">
   <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=cigdemsehitoglu&layout=normal&langs_count=6&card_width=420&bg_color=FFFFFF&title_color=0969DA&text_color=24292F&border_color=D0D7DE&prog_bar_bg_color=EAECEF&disable_animations=true"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=cigdemsehitoglu&layout=normal&langs_count=6&card_width=460&stats_format=percentages&size_weight=1&count_weight=0&bg_color=FFFFFF&title_color=0969DA&text_color=24292F&border_color=D0D7DE&prog_bar_bg_color=EAECEF&disable_animations=true"
     alt="Most Used Languages"
   />
 </p>
