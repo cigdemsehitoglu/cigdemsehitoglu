@@ -84,8 +84,14 @@ An end-to-end data engineering and analytics project combining NYC Yellow Taxi, 
 
 The project documents reproducible ETL, Spark and Parquet processing, DuckDB and dbt models, cloud warehouse work, data quality validation, and interactive analytics.
 
-- [Live Streamlit Application](https://nyc-urban-mobility-and-city-services-intelligence.streamlit.app/)
-- [Business Interview Studio](https://nyc-urban-mobility-and-city-services-intelligence.streamlit.app/business-interview-studio)
+<p align="left">
+  <a href="https://nyc-urban-mobility-and-city-services-intelligence.streamlit.app/">
+    <img src="https://img.shields.io/badge/Live%20Application-Open%20App-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="NYC Live Streamlit Application">
+  </a>
+  <a href="https://nyc-urban-mobility-and-city-services-intelligence.streamlit.app/business-interview-studio">
+    <img src="https://img.shields.io/badge/Business%20Interview%20Studio-Open%20Studio-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Business Interview Studio">
+  </a>
+</p>
 
 ---
 
