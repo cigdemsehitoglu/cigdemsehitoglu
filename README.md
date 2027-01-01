@@ -123,20 +123,6 @@ These contributions are listed according to their upstream pull-request status. 
 
 ## 📚 Additional Projects
 
-### [FDA Drug Shortage Intelligence](https://github.com/cigdemsehitoglu/FDA-Drug-Shortage-Intelligence)
-
-An exploratory analysis of FDA openFDA drug shortage records using Python, Pandas, SQLite, and SQL.
-
-Covers data preparation, relational storage, shortage status, dosage forms, manufacturers, reported reasons, and trend analysis.
-
-### [FDA Pharmaceutical Approval Intelligence](https://github.com/cigdemsehitoglu/FDA-Pharmaceutical-Approval-Intelligence)
-
-A regulatory analytics project integrating FDA Drugs@FDA and Orange Book product-level records.
-
-Includes a reproducible Python ETL workflow, identifier standardization, validated joins, SQL analysis, and an interactive dashboard.
-
-- [Live Streamlit Dashboard](https://fda-pharmaceutical-intelligence.streamlit.app/)
-
 ### [Polars Data Quality Profiler](https://github.com/cigdemsehitoglu/polars-data-quality-profiler)
 
 A collaborative data quality project built around Polars, focusing on profiling, validation, integration testing, and maintainable data quality workflows.
