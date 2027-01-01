@@ -70,7 +70,11 @@ A regulatory analytics project integrating FDA Drugs@FDA and Orange Book product
 
 Includes a reproducible Python ETL workflow, identifier standardization, validated joins, SQL analysis, and an interactive dashboard.
 
-- [Live Streamlit Dashboard](https://fda-pharmaceutical-intelligence.streamlit.app/)
+<p align="left">
+  <a href="https://fda-pharmaceutical-intelligence.streamlit.app/">
+    <img src="https://img.shields.io/badge/Live%20Streamlit%20Dashboard-Open%20Dashboard-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="FDA Pharmaceutical Approval Intelligence Dashboard">
+  </a>
+</p>
 
 ### [DataFlow Core](https://github.com/cigdemsehitoglu/dataflow-core)
 
