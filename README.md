@@ -161,12 +161,14 @@ A collaborative data quality project built around Polars, focusing on profiling,
 
 <p align="center">
   <img
-    src="https://github-stats-extended.vercel.app/api?username=cigdemsehitoglu&show_icons=true&rank_icon=github&theme=light_github&bg_color=FFFFFF&title_color=24292F&text_color=57606A&icon_color=0969DA&border_color=D0D7DE"
+    src="https://github-stats-extended.vercel.app/api?username=cigdemsehitoglu&show_icons=true&rank_icon=github&card_width=500&bg_color=FFFFFF&title_color=0969DA&text_color=24292F&icon_color=0969DA&border_color=D0D7DE"
     alt="GitHub Stats"
-    height="165"
   />
+</p>
+
+<p align="center">
   <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=cigdemsehitoglu&layout=normal&langs_count=8&card_width=400&theme=light_github&bg_color=FFFFFF&title_color=24292F&text_color=57606A&border_color=D0D7DE&prog_bar_bg_color=EAECEF"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=cigdemsehitoglu&layout=normal&langs_count=6&card_width=420&bg_color=FFFFFF&title_color=0969DA&text_color=24292F&border_color=D0D7DE&prog_bar_bg_color=EAECEF&disable_animations=true"
     alt="Most Used Languages"
   />
 </p>
@@ -175,6 +177,7 @@ A collaborative data quality project built around Polars, focusing on profiling,
   <img
     src="https://streak-stats.demolab.com?user=cigdemsehitoglu&background=FFFFFF&border=D0D7DE&stroke=FFFFFF&ring=0969DA&fire=E36209&currStreakNum=24292F&sideNums=24292F&currStreakLabel=57606A&sideLabels=57606A&dates=6E7781"
     alt="GitHub Contribution Streak"
+    width="620"
   />
 </p>
 
